@@ -1,0 +1,6 @@
+Reinforcement learning is a machine learning paradigm where an agent learns by interacting with an environment. 
+The agent receives rewards or penalties based on its actions.
+
+The goal of reinforcement learning is to maximize cumulative reward over time.
+
+Applications include robotics, game playing, and autonomous systems.
